@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+pydantic[email]
+passlib[bcrypt]
+python-jose
+python-dotenv
+aiofiles
+openai
+python-multipart
